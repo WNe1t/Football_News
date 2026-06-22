@@ -1,0 +1,144 @@
+.news-list-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px 20px 60px;
+}
+
+.news-list-header {
+  margin-bottom: 32px;
+}
+
+.news-list-header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0a1628;
+  margin: 16px 0 0;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.85rem;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.breadcrumb a {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #003580;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.breadcrumb a:hover { text-decoration: underline; }
+
+.breadcrumb .material-icons { font-size: 1rem; color: #aaa; }
+
+.news-list-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 20px;
+  color: #aaa;
+  gap: 12px;
+}
+
+.empty-state .material-icons { font-size: 3rem; }
+.empty-state p { font-size: 1.1rem; }
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.page-btn {
+  width: 40px;
+  height: 40px;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #334155;
+  transition: all 0.2s;
+}
+
+.page-btn:hover:not(:disabled) {
+  border-color: #003580;
+  color: #003580;
+}
+
+.page-btn.active {
+  background: #003580;
+  border-color: #003580;
+  color: white;
+}
+
+.page-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.skeleton {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+@media (max-width: 480px) {
+  .news-list-page {
+    padding: 18px 14px 48px;
+  }
+
+  .news-list-header {
+    margin-bottom: 20px;
+  }
+
+  .news-list-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .news-list-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin-bottom: 28px;
+  }
+
+  .breadcrumb {
+    font-size: 12px;
+    flex-wrap: wrap;
+  }
+
+  .pagination {
+    gap: 5px;
+  }
+
+  .page-btn {
+    width: 36px;
+    height: 36px;
+    font-size: 0.82rem;
+  }
+}
